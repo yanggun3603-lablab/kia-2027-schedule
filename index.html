@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14161A">
+<title>⚾ 2027 KIA 야구 일정표 | 2027 KBO 정규시즌 확정 135경기</title>
+<meta name="description" content="2027 KBO 정규시즌 KIA 타이거즈 확정 135경기 일정표. 월별·주말·수도권 필터, ⭐ 직관예정 체크, 구장별 예매처 안내.">
+<link rel="canonical" href="https://yanggun3603-lablab.github.io/kia-2027-schedule/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="2027 KIA 야구 일정표">
+<meta property="og:title" content="2027 KIA 타이거즈 정규시즌 135경기 일정표">
+<meta property="og:description" content="2027 KBO 정규시즌 KIA 타이거즈 확정 135경기 · 월별·주말·수도권 필터 · ⭐ 직관예정 체크 · 구장별 예매처 안내">
+<meta property="og:url" content="https://yanggun3603-lablab.github.io/kia-2027-schedule/">
+<meta property="og:image" content="https://yanggun3603-lablab.github.io/kia-2027-schedule/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2027 KIA 타이거즈 정규시즌 135경기 일정표">
+<meta name="twitter:description" content="2027 KBO 정규시즌 KIA 타이거즈 확정 135경기 · 월별·주말·수도권 필터 · ⭐ 직관예정 체크">
+<meta name="twitter:image" content="https://yanggun3603-lablab.github.io/kia-2027-schedule/og-image.png">
+<link rel="icon" type="image/svg+xml" href="./icon.svg">
+<link rel="manifest" href="./manifest.json">
+<style>
+  @font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-4Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+  @font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-5Medium.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+  @font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-6SemiBold.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+  @font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-7Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+  @font-face{font-family:'Paperlogy';src:url('./fonts/Paperlogy-8ExtraBold.woff2') format('woff2');font-weight:800;font-style:normal;font-display:swap}
+  :root{
+    --bg:#F2F3F6;
+    --card:#FFFFFF;
+    --card-2:#EDEFF3;
+    --ink:#14161B;
+    --sub:#57606D;
+    --line:#E1E4EA;
+    --red:#EA0029;
+    --red-deep:#C8102E;
+    --red-text:#BE0D2A;
+    --red-soft:#FCE7EB;
+    --blue:#1F4E8C;
+    --blue-soft:#E6EEF9;
+    --star:#A86500;
+    --star-soft:#FFF3D9;
+    --shadow:0 1px 0 rgba(20,22,27,.04), 0 10px 26px -20px rgba(20,22,27,.45);
+    --radius:20px;
+    color-scheme:light dark;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0D0F13;
+      --card:#171A21;
+      --card-2:#212532;
+      --ink:#F1F3F6;
+      --sub:#A3ABBA;
+      --line:#2A2F3B;
+      --red:#FF4D63;
+      --red-deep:#C8102E;
+      --red-text:#FF909D;
+      --red-soft:rgba(234,0,41,.20);
+      --blue:#9BB8E8;
+      --blue-soft:rgba(120,160,230,.16);
+      --star:#FFD166;
+      --star-soft:rgba(255,209,102,.15);
+      --shadow:0 1px 0 rgba(0,0,0,.5), 0 12px 30px -22px #000;
+    }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background-color:var(--bg);
+    color:var(--ink);
+    font-family:'Paperlogy',Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+    font-size:16px;
+    line-height:1.5;
+    letter-spacing:-.01em;
+    -webkit-font-smoothing:antialiased;
+    -webkit-text-size-adjust:100%;
+    overflow-wrap:break-word;
+  }
+  button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  a{color:inherit}
+  h1,h2,h3,p{margin:0}
+  .app{max-width:720px;margin:0 auto;padding:14px 16px calc(36px + env(safe-area-inset-bottom))}
+
+  /* ---------- header ---------- */
+  .top{display:flex;align-items:center;gap:12px;padding:2px 2px 14px}
+  .logo{width:46px;height:46px;flex:0 0 46px;border-radius:15px;display:grid;place-items:center;font-size:23px;background:linear-gradient(150deg,#FF2A48,#C8102E);color:#fff;box-shadow:var(--shadow)}
+  .top-txt{min-width:0;flex:1}
+  h1{font-size:19px;font-weight:800;letter-spacing:-.025em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .top-sub{margin-top:2px;font-size:12.5px;color:var(--sub);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+  /* ---------- segmented tabs ---------- */
+  .seg{display:flex;gap:3px;padding:4px;background:var(--card);border-radius:16px;box-shadow:var(--shadow);margin-bottom:14px}
+  .seg button{flex:1;min-width:0;min-height:46px;border-radius:12px;font-weight:800;font-size:13.5px;letter-spacing:-.02em;color:var(--sub);display:flex;align-items:center;justify-content:center;gap:5px;padding:0 4px;white-space:nowrap}
+  .seg button[aria-selected="true"]{background:var(--red-deep);color:#fff}
+  .seg button:active{opacity:.82}
+  .tab-badge{flex:0 0 auto;min-width:19px;height:19px;padding:0 5px;border-radius:999px;background:var(--red-soft);color:var(--red-text);font-size:11px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:0;display:inline-flex;align-items:center;justify-content:center;line-height:1}
+  .seg button[aria-selected="true"] .tab-badge{background:#fff;color:var(--red-text)}
+
+  /* ---------- panels ---------- */
+  #schedulePanel,#picksPanel{display:none}
+  body[data-view="schedule"] #schedulePanel{display:block}
+  body[data-view="picks"] #picksPanel{display:block}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;overflow:hidden;border-radius:24px;padding:18px 18px 18px;min-height:214px;color:#fff;
+    background:radial-gradient(230px 180px at 100% 100%, rgba(234,0,41,.55), transparent 72%),
+               radial-gradient(200px 160px at 0% 0%, rgba(234,0,41,.18), transparent 70%),
+               linear-gradient(135deg,#111318 0%,#191C24 55%,#2B0C13 100%);
+    box-shadow:0 16px 34px -22px rgba(20,22,27,.8)}
+  .hero-stripes{position:absolute;inset:0;pointer-events:none;
+    background:repeating-linear-gradient(112deg, rgba(234,0,41,0) 0 26px, rgba(234,0,41,.22) 26px 34px);
+    -webkit-mask-image:linear-gradient(100deg, transparent 45%, #000 100%);
+    mask-image:linear-gradient(100deg, transparent 45%, #000 100%)}
+  .hero-kicker{position:relative;z-index:2;display:block;font-size:11.5px;font-weight:800;letter-spacing:.10em;color:rgba(255,255,255,.72)}
+  .hero-title{position:relative;z-index:2;margin-top:8px;font-size:28px;font-weight:800;letter-spacing:-.03em;line-height:1.12;color:#fff}
+  .hero-line{position:relative;z-index:2;margin-top:8px;font-size:13.5px;font-weight:700;color:#fff;letter-spacing:-.01em}
+  .hero-line2{position:relative;z-index:2;margin-top:3px;font-size:12px;font-weight:500;color:rgba(255,255,255,.72)}
+  .hero-dday{position:relative;z-index:2;display:inline-flex;align-items:center;margin-top:12px;padding:5px 12px;border-radius:999px;background:var(--red);color:#fff;font-size:12.5px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:0}
+  .hero-badge{position:absolute;right:14px;bottom:14px;z-index:2;width:96px;height:96px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;transform:rotate(-8deg);
+    background:linear-gradient(150deg,#FF2A48,#C8102E);
+    box-shadow:0 8px 18px rgba(0,0,0,.45), inset 0 0 0 3px rgba(255,255,255,.20), inset 0 0 0 5px rgba(255,255,255,.10)}
+  .hero-badge b{font-size:34px;font-weight:800;letter-spacing:-.04em;color:#fff;font-variant-numeric:tabular-nums}
+  .hero-badge span{margin-top:4px;font-size:9.5px;font-weight:800;letter-spacing:.18em;color:rgba(255,255,255,.88)}
+
+  /* ---------- stats ---------- */
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 2px 9px;text-align:center;min-width:0}
+  .stat .k{display:block;font-size:11.5px;font-weight:700;color:var(--sub);white-space:nowrap}
+  .stat .v{display:block;margin-top:1px;font-size:19px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1.2;white-space:nowrap}
+  .stat .v small{font-size:11px;font-weight:700;color:var(--sub);margin-left:1px;letter-spacing:0}
+  .stat.accent .v{color:var(--red-text)}
+
+  /* ---------- facts ---------- */
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .facts{margin-top:10px;padding:13px 16px 12px}
+  .notes{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  .notes li{display:flex;gap:8px;font-size:12.5px;color:var(--sub);font-weight:500;line-height:1.45}
+  .notes b{flex:0 0 auto;min-width:72px;color:var(--ink);font-weight:800;font-size:12px;white-space:nowrap}
+
+  /* ---------- filter ---------- */
+  .filter{margin-top:14px}
+  .months{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+  .chip{flex:0 0 auto;min-height:42px;padding:0 13px;border-radius:999px;background:var(--card);box-shadow:var(--shadow);font-size:13.5px;font-weight:700;color:var(--sub);display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+  .chip .n{font-size:11px;font-weight:800;opacity:.62;font-variant-numeric:tabular-nums}
+  .chip[aria-pressed="true"]{background:var(--red-deep);color:#fff}
+  .chip[aria-pressed="true"] .n{opacity:.82}
+  .chip:active{opacity:.82}
+  .toggles{display:flex;gap:6px}
+  .tog{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:0 8px;border-radius:14px;background:var(--card);box-shadow:var(--shadow);font-size:13.5px;font-weight:800;color:var(--ink);white-space:nowrap;text-align:center}
+  .tog .n{flex:0 0 auto;font-size:12px;font-weight:800;font-variant-numeric:tabular-nums;padding:3px 9px;border-radius:999px;background:var(--card-2);color:var(--sub)}
+  .tog[aria-pressed="true"]{background:var(--red-deep);color:#fff}
+  .tog[aria-pressed="true"] .n{background:rgba(255,255,255,.22);color:#fff}
+  .tog:active{opacity:.85}
+  .count{margin:12px 3px 0;font-size:12.5px;font-weight:700;color:var(--sub)}
+  .count b{color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums}
+
+  /* ---------- list ---------- */
+  .group{margin-top:16px}
+  .gh{display:flex;align-items:center;gap:8px;margin:0 3px 8px}
+  .gh h2{font-size:15px;font-weight:800;letter-spacing:-.015em}
+  .gh .n{font-size:11.5px;font-weight:800;color:var(--sub);background:var(--card);padding:3px 9px;border-radius:999px;box-shadow:var(--shadow);font-variant-numeric:tabular-nums}
+  .game{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:12px 14px 12px;margin-top:8px;transition:background .15s,border-color .15s}
+  .game.is-picked{background:var(--red-soft);border-color:color-mix(in srgb, var(--red) 55%, transparent)}
+  .g-top{display:flex;align-items:flex-start;gap:11px}
+  .g-date{flex:0 0 46px;width:46px;text-align:center;border-radius:13px;background:var(--card-2);padding:5px 0 4px;line-height:1.1}
+  .g-date b{display:block;font-size:19px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+  .g-date span{display:block;font-size:11.5px;font-weight:800;color:var(--sub)}
+  .g-date.sat span{color:var(--blue)}
+  .g-date.sun span{color:var(--red-text)}
+  .g-main{flex:1;min-width:0}
+  .g-title{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:16px;font-weight:700;letter-spacing:-.015em;line-height:1.3}
+  .g-title .vs{color:var(--sub);font-weight:600;font-size:13px}
+  .ha{font-size:11px;font-weight:800;padding:2px 7px;border-radius:7px;white-space:nowrap;line-height:1.5}
+  .ha.home{color:#fff;background:var(--red-deep)}
+  .ha.away{color:var(--sub);background:var(--card-2);border:1px solid var(--line)}
+  .g-meta{margin-top:3px;font-size:12.5px;color:var(--sub);font-weight:600;display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+  .g-meta .venue{color:var(--ink);font-weight:700}
+  .tag{font-size:11px;font-weight:800;padding:2px 6px;border-radius:6px;background:var(--card-2);color:var(--sub);white-space:nowrap;line-height:1.4}
+  .tag.hot{color:#fff;background:var(--red-deep)}
+  .tag.cap{color:var(--blue);background:var(--blue-soft)}
+  .tag.time{color:var(--red-text);background:var(--red-soft)}
+  .tag.dday{color:var(--star);background:var(--star-soft)}
+  .g-book{display:inline-flex;align-items:center;gap:5px;margin-top:8px;font-size:12px;font-weight:700;color:var(--sub);text-decoration:none}
+  .g-book .k{font-size:11px;font-weight:800;color:var(--sub);background:var(--card-2);padding:2px 6px;border-radius:6px;white-space:nowrap}
+  .g-book .v{color:var(--red-text);font-weight:800}
+  .g-book i{font-style:normal;font-size:12px;color:var(--red-text);font-weight:800}
+  .g-book:active{opacity:.75}
+  .g-pick{display:flex;align-items:center;justify-content:center;gap:5px;width:100%;min-height:44px;margin-top:10px;border-radius:12px;background:var(--card-2);font-size:13.5px;font-weight:800;color:var(--sub);white-space:nowrap}
+  .g-pick:active{opacity:.82}
+  .g-pick[aria-pressed="true"]{background:var(--red-deep);color:#fff}
+  .g-pick.unpick{background:var(--card);border:1px solid color-mix(in srgb, var(--red) 30%, transparent);color:var(--red-text)}
+  .g-pick.unpick:active{opacity:.82}
+  .break{display:flex;align-items:center;gap:10px;margin-top:8px;padding:11px 14px;border-radius:16px;background:var(--card-2);font-size:12.5px;font-weight:600;color:var(--sub);line-height:1.4}
+  .break b{color:var(--ink);font-weight:800;margin-right:4px}
+  .empty{margin-top:10px;padding:14px;border-radius:16px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);text-align:center;font-size:13.5px;font-weight:600;color:var(--sub)}
+
+  /* ---------- 직관예정 탭 ---------- */
+  .picks-head{padding:14px 16px 13px}
+  .picks-head-row{display:flex;align-items:center;gap:8px}
+  .picks-head h2{font-size:16px;font-weight:800;letter-spacing:-.02em}
+  .picks-count{margin-left:auto;font-size:11.5px;font-weight:800;color:var(--red-text);background:var(--red-soft);padding:3px 10px;border-radius:999px;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .picks-sub{margin-top:4px;font-size:12.5px;color:var(--sub);font-weight:500;line-height:1.45}
+  .book-link{display:flex;align-items:center;gap:6px;margin-top:10px;min-height:44px;padding:0 12px;border-radius:12px;background:var(--card);border:1px solid color-mix(in srgb, var(--red) 32%, transparent);color:var(--red-text);font-size:13px;font-weight:800;text-decoration:none}
+  .book-link .k{font-size:11px;font-weight:800;opacity:.78}
+  .book-link i{margin-left:auto;font-style:normal;font-size:14px;font-weight:800}
+  .book-link:active{opacity:.82}
+  .picks-empty{margin-top:10px;padding:30px 18px 26px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);text-align:center}
+  .pe-title{font-size:17px;font-weight:800;letter-spacing:-.02em}
+  .pe-desc{margin-top:8px;font-size:13px;font-weight:500;color:var(--sub);line-height:1.55}
+  .pe-desc b{color:var(--ink);font-weight:800}
+  .pe-btn{margin-top:16px;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:48px;padding:0 20px;border-radius:14px;background:var(--red-deep);color:#fff;font-size:14px;font-weight:800}
+  .pe-btn:active{opacity:.85}
+
+  /* ---------- 미편성 / 예매처 ---------- */
+  .rest{margin-top:22px;padding:14px 16px}
+  .rest-h{display:flex;align-items:center;gap:8px}
+  .rest-h h2{font-size:15px;font-weight:800;letter-spacing:-.015em}
+  .rest-h .n{margin-left:auto;font-size:11.5px;font-weight:800;color:var(--sub);background:var(--card-2);padding:3px 9px;border-radius:999px;white-space:nowrap}
+  .rest-sub{margin-top:4px;font-size:12px;color:var(--sub);font-weight:500;line-height:1.45}
+  .rest-list{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .rest-list li{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:700;padding:6px 10px;border-radius:10px;background:var(--card-2);color:var(--ink)}
+  .rest-list li .ha2{font-size:11px;font-weight:800;color:var(--sub)}
+  .ref{margin-top:12px;padding:14px 16px}
+  .ref h2{font-size:15px;font-weight:800;letter-spacing:-.015em}
+  .ref-sub{margin-top:3px;font-size:12px;color:var(--sub);font-weight:500;line-height:1.45}
+  .ref-list{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
+  .ref-list a{display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border-radius:12px;background:var(--card-2);text-decoration:none}
+  .ref-list a:active{opacity:.82}
+  .ref-list b{font-size:13px;font-weight:800;white-space:nowrap}
+  .ref-list span{flex:1;min-width:0;font-size:11.5px;color:var(--sub);font-weight:600;text-align:right;line-height:1.35}
+  .ref-list i{font-style:normal;font-size:13px;color:var(--red-text);font-weight:800}
+  .ref-note{margin-top:9px;font-size:11.5px;color:var(--sub);font-weight:500;line-height:1.5}
+  .ref-note a{color:var(--red-text);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+
+  /* ---------- footer ---------- */
+  .foot{margin-top:20px;text-align:center}
+  .foot-brand{display:inline-flex;align-items:center;gap:6px;padding:6px 13px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:12px;font-weight:800;color:var(--ink);box-shadow:var(--shadow)}
+  .foot-brand span{color:var(--sub);font-weight:600}
+  .sync{margin:10px 0 0;font-size:12px;color:var(--sub);font-weight:500;line-height:1.55}
+  .disclaimer{margin:8px 0 0;font-size:11px;color:var(--sub);font-weight:500;line-height:1.5;opacity:.9}
+
+  .toast{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom));transform:translate(-50%,16px);background:var(--ink);color:var(--card);padding:13px 20px;border-radius:15px;font-size:14px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .22s,transform .22s;z-index:60;box-shadow:var(--shadow);max-width:calc(100vw - 40px);text-align:center}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  @media (min-width:640px){
+    .app{padding:22px 20px 44px}
+    .hero{min-height:236px;padding:22px 24px}
+    .hero-title{font-size:34px}
+    .hero-line{font-size:14.5px}
+    .hero-badge{width:112px;height:112px;right:22px;bottom:20px}
+    .hero-badge b{font-size:40px}
+    .stat .v{font-size:22px}
+  }
+</style>
+</head>
+<body data-view="schedule">
+<div class="app">
+  <header class="top">
+    <div class="logo" aria-hidden="true">⚾</div>
+    <div class="top-txt">
+      <h1>2027 KIA 야구 일정표</h1>
+      <p class="top-sub">2027 KBO 정규시즌 · 확정 135경기</p>
+    </div>
+  </header>
+
+  <nav class="seg" id="seg" role="tablist" aria-label="보기 전환">
+    <button role="tab" type="button" data-view="schedule" aria-selected="true">📅 2027 일정</button>
+    <button role="tab" type="button" data-view="picks" aria-selected="false" aria-label="직관예정 0경기">⭐ 직관예정<span class="tab-badge" id="picksTabBadge">0</span></button>
+  </nav>
+
+  <main class="panels">
+    <section id="schedulePanel" aria-label="2027 KIA 타이거즈 경기 일정">
+
+      <section class="hero" id="hero" aria-label="2027 시즌 요약">
+        <div class="hero-stripes" aria-hidden="true"></div>
+        <span class="hero-kicker">2027 KBO 정규시즌 · KIA 타이거즈</span>
+        <h2 class="hero-title">KIA 타이거즈</h2>
+        <p class="hero-line">3/20(토) 광주 vs 키움 · 개막전</p>
+        <p class="hero-line2">135경기 확정 + 잔여 9경기 추후 편성</p>
+        <span class="hero-dday" id="heroDday">개막 D-92</span>
+        <div class="hero-badge" aria-hidden="true"><b>135</b><span>GAMES</span></div>
+      </section>
+
+      <div class="stats" id="statBox" aria-label="시즌 요약 숫자"></div>
+
+      <section class="card facts" aria-label="시즌 메모">
+        <ul class="notes">
+          <li><b>어린이날</b><span>5/5(수) 창원 vs NC (원정)</span></li>
+          <li><b>올스타 휴식기</b><span>7/2(금)~7/7(수) · 올스타전 7/3(토)</span></li>
+          <li><b>혹서기</b><span>6월~9/12 주말·공휴일 18:00 개시</span></li>
+          <li><b>잔여 9경기</b><span>우천 취소분과 함께 추후 편성 (홈 5 · 원정 4)</span></li>
+        </ul>
+      </section>
+
+      <div class="filter">
+        <div class="months" id="months" role="group" aria-label="월별 필터"></div>
+        <div class="toggles" role="group" aria-label="경기 필터">
+          <button class="tog" id="capBtn" type="button" aria-pressed="false"></button>
+          <button class="tog" id="weekendBtn" type="button" aria-pressed="false"></button>
+        </div>
+      </div>
+      <p class="count" id="gameCount" aria-live="polite"></p>
+      <div id="gameList"></div>
+      <div class="empty" id="emptyBox" hidden></div>
+
+      <section class="card rest" aria-label="미편성 잔여 경기">
+        <div class="rest-h"><h2>미편성 잔여 9경기</h2><span class="n">홈 5 · 원정 4</span></div>
+        <p class="rest-sub">우천 취소분과 함께 추후 편성 예정 (KBO 발표 45경기 중 KIA 9경기)</p>
+        <ul class="rest-list">
+          <li>두산 <span class="ha2">홈·광주</span></li>
+          <li>SSG <span class="ha2">홈·광주</span></li>
+          <li>한화 <span class="ha2">원정·대전</span></li>
+          <li>KT <span class="ha2">홈·광주</span></li>
+          <li>LG <span class="ha2">원정·잠실</span></li>
+          <li>키움 <span class="ha2">원정·고척</span></li>
+          <li>삼성 <span class="ha2">홈·광주</span></li>
+          <li>롯데 <span class="ha2">홈·광주</span></li>
+          <li>NC <span class="ha2">원정·창원</span></li>
+        </ul>
+      </section>
+
+      <section class="card ref" aria-label="공식 예매처 안내">
+        <h2>공식 예매처</h2>
+        <p class="ref-sub">홈팀의 공식 예매처에서 예매해요. (KIA 홈은 광주)</p>
+        <ul class="ref-list">
+          <li><a href="https://www.ticketlink.co.kr/sports/baseball" target="_blank" rel="noopener"><b>티켓링크</b><span>KIA · LG · KT · 한화 · 삼성 홈</span><i>↗</i></a></li>
+          <li><a href="https://nol.yanolja.com/ticket/genre/sports" target="_blank" rel="noopener"><b>인터파크(NOL)</b><span>두산 · 키움 홈</span><i>↗</i></a></li>
+          <li><a href="https://ticket.ssg.com/" target="_blank" rel="noopener"><b>SSG 구단 예매</b><span>SSG 홈 · 구단 자체 예매</span><i>↗</i></a></li>
+          <li><a href="https://ticket.giantsclub.com/" target="_blank" rel="noopener"><b>롯데 구단 예매</b><span>롯데 홈 · 구단 자체 예매</span><i>↗</i></a></li>
+          <li><a href="https://ticket.ncdinos.com/" target="_blank" rel="noopener"><b>NC 구단 예매</b><span>NC 홈 · 구단 자체 예매</span><i>↗</i></a></li>
+        </ul>
+        <p class="ref-note">KBO <a href="https://www.koreabaseball.com/Kbo/League/Map.aspx" target="_blank" rel="noopener">구단별 티켓 안내</a> 기준 (2026-12-18 확인) · 포스트시즌은 예매처가 달라요.</p>
+      </section>
+    </section>
+
+    <section id="picksPanel" aria-label="직관예정 경기">
+      <section class="card picks-head" aria-label="직관예정 요약">
+        <div class="picks-head-row">
+          <h2>직관예정 경기</h2>
+          <span class="picks-count" id="picksCount">0경기</span>
+        </div>
+        <p class="picks-sub">2027 일정에서 '직관예정'으로 체크한 경기만 월별·날짜순으로 모았어요. 찜 목록은 이 브라우저에만 저장돼요.</p>
+      </section>
+      <div id="picksList"></div>
+      <div class="picks-empty" id="picksEmpty">
+        <p class="pe-title">아직 직관예정 경기가 없어요</p>
+        <p class="pe-desc">2027 일정 탭에서 보고 싶은 경기의 <b>☆ 직관예정</b>을 누르면<br>이곳에 월별·날짜순으로 모여요.</p>
+        <button class="pe-btn" id="picksGoSchedule" type="button">📅 2027 일정 보러 가기</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p class="foot-brand">⚾ 말로하는 AI <span>(@maloi_ai_lab) 공유용</span></p>
+    <p class="sync">2027 KBO 정규시즌 일정 · KBO 공식 발표(2026-12-18) 기준<br>잔여 9경기는 추후 편성 예정 · 경기 시간은 변경될 수 있어요</p>
+    <p class="disclaimer">KIA 타이거즈 구단 공식 앱이 아닌, 공개 일정을 정리한 비공식 일정표예요.</p>
+  </footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ================= 상수 ================= */
+  const WD = ['일','월','화','수','목','금','토'];
+  const KEY_MONTH = 'kia2027.month';
+  const KEY_CAP = 'kia2027.cap';
+  const KEY_WEEKEND = 'kia2027.weekend';
+  const KEY_PICKS = 'kia2027.picks.v1';
+  const OPEN = '2027-03-20';
+  const LAST = '2027-08-29';
+  const CAP_VENUES = ['잠실','고척','수원','문학'];
+  /* 홈팀별 공식 예매처 — KBO 구단별 티켓 안내(koreabaseball.com, 2026-12-18 확인) 기준 */
+  const BOOK = {
+    'KIA': {name:'티켓링크', url:'https://www.ticketlink.co.kr/sports/baseball'},
+    'LG': {name:'티켓링크', url:'https://www.ticketlink.co.kr/sports/baseball'},
+    'KT': {name:'티켓링크', url:'https://www.ticketlink.co.kr/sports/baseball'},
+    '한화': {name:'티켓링크', url:'https://www.ticketlink.co.kr/sports/baseball'},
+    '삼성': {name:'티켓링크', url:'https://www.ticketlink.co.kr/sports/baseball'},
+    '두산': {name:'인터파크(NOL)', url:'https://nol.yanolja.com/ticket/genre/sports'},
+    '키움': {name:'인터파크(NOL)', url:'https://nol.yanolja.com/ticket/genre/sports'},
+    'SSG': {name:'SSG 구단 예매', url:'https://ticket.ssg.com/'},
+    '롯데': {name:'롯데 구단 예매', url:'https://ticket.giantsclub.com/'},
+    'NC': {name:'NC 구단 예매', url:'https://ticket.ncdinos.com/'}
+  };
+
+  /* 2027 KBO 정규시즌 KIA 타이거즈 확정 135경기 — [날짜, 상대, 홈/원정, 구장, 개시시각, 태그] */
+  const GAMES_RAW = [["2027-03-20","키움","홈","광주","","개막전"],["2027-03-21","키움","홈","광주","","개막 2연전"],["2027-03-23","NC","홈","광주","",""],["2027-03-24","NC","홈","광주","",""],["2027-03-25","NC","홈","광주","",""],["2027-03-26","두산","원정","잠실","",""],["2027-03-27","두산","원정","잠실","",""],["2027-03-28","두산","원정","잠실","",""],["2027-03-30","SSG","원정","문학","",""],["2027-03-31","SSG","원정","문학","",""],["2027-04-01","SSG","원정","문학","",""],["2027-04-02","롯데","홈","광주","",""],["2027-04-03","롯데","홈","광주","",""],["2027-04-04","롯데","홈","광주","",""],["2027-04-06","삼성","홈","광주","",""],["2027-04-07","삼성","홈","광주","",""],["2027-04-08","삼성","홈","광주","",""],["2027-04-09","LG","원정","잠실","",""],["2027-04-10","LG","원정","잠실","",""],["2027-04-11","LG","원정","잠실","",""],["2027-04-13","KT","원정","수원","",""],["2027-04-14","KT","원정","수원","",""],["2027-04-15","KT","원정","수원","",""],["2027-04-16","한화","홈","광주","",""],["2027-04-17","한화","홈","광주","",""],["2027-04-18","한화","홈","광주","",""],["2027-04-20","삼성","원정","대구","",""],["2027-04-21","삼성","원정","대구","",""],["2027-04-22","삼성","원정","대구","",""],["2027-04-23","SSG","홈","광주","",""],["2027-04-24","SSG","홈","광주","",""],["2027-04-25","SSG","홈","광주","",""],["2027-04-27","KT","홈","광주","",""],["2027-04-28","KT","홈","광주","",""],["2027-04-29","KT","홈","광주","",""],["2027-04-30","한화","원정","대전","",""],["2027-05-01","한화","원정","대전","",""],["2027-05-02","한화","원정","대전","",""],["2027-05-04","NC","원정","창원","",""],["2027-05-05","NC","원정","창원","","어린이날"],["2027-05-06","NC","원정","창원","",""],["2027-05-07","LG","홈","광주","",""],["2027-05-08","LG","홈","광주","",""],["2027-05-09","LG","홈","광주","",""],["2027-05-11","두산","홈","광주","",""],["2027-05-12","두산","홈","광주","",""],["2027-05-13","두산","홈","광주","",""],["2027-05-14","키움","원정","고척","",""],["2027-05-15","키움","원정","고척","",""],["2027-05-16","키움","원정","고척","",""],["2027-05-18","롯데","원정","사직","",""],["2027-05-19","롯데","원정","사직","",""],["2027-05-20","롯데","원정","사직","",""],["2027-05-21","두산","홈","광주","",""],["2027-05-22","두산","홈","광주","",""],["2027-05-23","두산","홈","광주","",""],["2027-05-25","KT","홈","광주","",""],["2027-05-26","KT","홈","광주","",""],["2027-05-27","KT","홈","광주","",""],["2027-05-28","키움","원정","고척","",""],["2027-05-29","키움","원정","고척","",""],["2027-05-30","키움","원정","고척","",""],["2027-06-01","LG","원정","잠실","",""],["2027-06-02","LG","원정","잠실","",""],["2027-06-03","LG","원정","잠실","",""],["2027-06-04","NC","홈","광주","",""],["2027-06-05","NC","홈","광주","18:00",""],["2027-06-06","NC","홈","광주","18:00",""],["2027-06-08","한화","홈","광주","",""],["2027-06-09","한화","홈","광주","",""],["2027-06-10","한화","홈","광주","",""],["2027-06-11","KT","원정","수원","",""],["2027-06-12","KT","원정","수원","18:00",""],["2027-06-13","KT","원정","수원","18:00",""],["2027-06-15","SSG","원정","문학","",""],["2027-06-16","SSG","원정","문학","",""],["2027-06-17","SSG","원정","문학","",""],["2027-06-18","두산","원정","잠실","",""],["2027-06-19","두산","원정","잠실","18:00",""],["2027-06-20","두산","원정","잠실","18:00",""],["2027-06-22","롯데","홈","광주","",""],["2027-06-23","롯데","홈","광주","",""],["2027-06-24","롯데","홈","광주","",""],["2027-06-25","삼성","홈","광주","",""],["2027-06-26","삼성","홈","광주","18:00",""],["2027-06-27","삼성","홈","광주","18:00",""],["2027-06-29","한화","원정","대전","",""],["2027-06-30","한화","원정","대전","",""],["2027-07-01","한화","원정","대전","",""],["2027-07-08","키움","홈","광주","","후반기 개막"],["2027-07-09","키움","홈","광주","",""],["2027-07-10","키움","홈","광주","18:00",""],["2027-07-11","키움","홈","광주","18:00",""],["2027-07-13","SSG","홈","광주","",""],["2027-07-14","SSG","홈","광주","",""],["2027-07-15","SSG","홈","광주","",""],["2027-07-16","NC","원정","창원","",""],["2027-07-17","NC","원정","창원","18:00",""],["2027-07-18","NC","원정","창원","18:00",""],["2027-07-20","롯데","원정","사직","",""],["2027-07-21","롯데","원정","사직","",""],["2027-07-22","롯데","원정","사직","",""],["2027-07-23","LG","홈","광주","",""],["2027-07-24","LG","홈","광주","18:00",""],["2027-07-25","LG","홈","광주","18:00",""],["2027-07-27","삼성","원정","대구","",""],["2027-07-28","삼성","원정","대구","",""],["2027-07-29","삼성","원정","대구","",""],["2027-07-30","SSG","원정","문학","",""],["2027-07-31","SSG","원정","문학","18:00",""],["2027-08-01","SSG","원정","문학","18:00",""],["2027-08-03","NC","홈","광주","",""],["2027-08-04","NC","홈","광주","",""],["2027-08-05","NC","홈","광주","",""],["2027-08-06","삼성","원정","대구","",""],["2027-08-07","삼성","원정","대구","18:00",""],["2027-08-08","삼성","원정","대구","18:00",""],["2027-08-10","LG","홈","광주","",""],["2027-08-11","LG","홈","광주","",""],["2027-08-12","LG","홈","광주","",""],["2027-08-13","KT","원정","수원","",""],["2027-08-14","KT","원정","수원","18:00",""],["2027-08-15","KT","원정","수원","18:00",""],["2027-08-17","두산","원정","잠실","",""],["2027-08-18","두산","원정","잠실","",""],["2027-08-19","두산","원정","잠실","",""],["2027-08-20","한화","홈","광주","",""],["2027-08-21","한화","홈","광주","18:00",""],["2027-08-22","한화","홈","광주","18:00",""],["2027-08-24","롯데","원정","사직","",""],["2027-08-25","롯데","원정","사직","",""],["2027-08-26","롯데","원정","사직","",""],["2027-08-27","키움","홈","광주","",""],["2027-08-28","키움","홈","광주","18:00",""],["2027-08-29","키움","홈","광주","18:00",""]];
+
+  /* ================= date helpers ================= */
+  const pad = n => String(n).padStart(2,'0');
+  function parseYmd(s){
+    const p = String(s||'').split('-').map(Number);
+    if (p.length !== 3 || !p[0]) return null;
+    return new Date(p[0], p[1]-1, p[2]);
+  }
+  function diffDays(a, b){
+    const da = parseYmd(a), db = parseYmd(b);
+    if (!da || !db) return 0;
+    return Math.round((da - db) / 86400000);
+  }
+  function todayKST(){
+    try{
+      return new Intl.DateTimeFormat('en-CA', {timeZone:'Asia/Seoul', year:'numeric', month:'2-digit', day:'2-digit'}).format(new Date());
+    }catch(e){
+      const d = new Date();
+      return d.getFullYear() + '-' + pad(d.getMonth()+1) + '-' + pad(d.getDate());
+    }
+  }
+  const store = {
+    get(k){ try{ return sessionStorage.getItem(k); }catch(e){ return null; } },
+    set(k, v){ try{ sessionStorage.setItem(k, v); }catch(e){} }
+  };
+
+  /* ================= DOM helpers ================= */
+  const $ = id => document.getElementById(id);
+  function el(tag, attrs, ...kids){
+    const node = document.createElement(tag);
+    if (attrs) for (const k in attrs){
+      const v = attrs[k];
+      if (v === null || v === undefined || v === false) continue;
+      if (k === 'class') node.className = v;
+      else if (k === 'text') node.textContent = v;
+      else if (k.slice(0,2) === 'on') node.addEventListener(k.slice(2), v);
+      else node.setAttribute(k, v === true ? '' : String(v));
+    }
+    kids.flat().forEach(kid => {
+      if (kid === null || kid === undefined || kid === false) return;
+      node.append(kid.nodeType ? kid : document.createTextNode(String(kid)));
+    });
+    return node;
+  }
+  function clear(node){ while (node.firstChild) node.removeChild(node.firstChild); }
+
+  let toastTimer = null;
+  function showToast(msg){
+    const node = $('toast');
+    if (!node) return;
+    node.textContent = msg;
+    node.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => node.classList.remove('show'), 2200);
+  }
+
+  /* ================= 경기 데이터 ================= */
+  const GAMES = GAMES_RAW.map(r => {
+    const p = parseYmd(r[0]);
+    return {
+      id: r[0], date: r[0], m: p.getMonth()+1, d: p.getDate(),
+      dow: WD[p.getDay()], dowIdx: p.getDay(),
+      opp: r[1], ha: r[2], venue: r[3], time: r[4] || '',
+      tags: r[5] ? r[5].split(',') : [],
+      cap: CAP_VENUES.indexOf(r[3]) >= 0,
+      home: r[2] === '홈' ? 'KIA' : r[1]
+    };
+  });
+  const GAME_BY_ID = {};
+  GAMES.forEach(g => { GAME_BY_ID[g.id] = g; });
+  const isWeekend = g => g.dow === '토' || g.dow === '일';
+  const bookOf = g => BOOK[g.home] || null;
+
+  /* ================= 필터 상태 ================= */
+  let bMonth = store.get(KEY_MONTH) || 'all';
+  if (bMonth !== 'all' && ['3','4','5','6','7','8'].indexOf(bMonth) < 0) bMonth = 'all';
+  let bCap = store.get(KEY_CAP) === '1';
+  let bWeekend = store.get(KEY_WEEKEND) === '1';
+
+  /* ================= 직관예정 (localStorage) ================= */
+  function readPicks(){
+    try{
+      const v = JSON.parse(localStorage.getItem(KEY_PICKS) || '[]');
+      if (!Array.isArray(v)) return new Set();
+      const out = new Set();
+      v.forEach(id => { if (typeof id === 'string' && GAME_BY_ID[id]) out.add(id); });
+      return out;
+    }catch(e){ return new Set(); }
+  }
+  function writePicks(set){
+    try{ localStorage.setItem(KEY_PICKS, JSON.stringify(Array.from(set))); }catch(e){}
+  }
+  function togglePick(id){
+    const picks = readPicks();
+    let added;
+    if (picks.has(id)){ picks.delete(id); added = false; }
+    else { picks.add(id); added = true; }
+    writePicks(picks);
+    renderSummary();
+    renderList();
+    renderPicks();
+    showToast(added ? '⭐ 직관예정에 추가했어요' : '직관예정에서 해제했어요');
+  }
+
+  /* ================= 요약 ================= */
+  function ddayLabel(){
+    const t = todayKST();
+    if (t < OPEN) return '개막 D-' + diffDays(OPEN, t);
+    if (t <= LAST) return '시즌 진행 중';
+    return '시즌 종료';
+  }
+  function ddayText(g){
+    const n = diffDays(g.date, todayKST());
+    if (n === 0) return 'D-DAY';
+    return n > 0 ? 'D-' + n : 'D+' + Math.abs(n);
+  }
+  function renderSummary(){
+    const dd = $('heroDday');
+    if (dd) dd.textContent = ddayLabel();
+
+    const picks = readPicks();
+    const planN = GAMES.filter(g => picks.has(g.id)).length;
+    const badge = $('picksTabBadge');
+    if (badge) badge.textContent = String(planN);
+    const picksTab = document.querySelector('#seg button[data-view="picks"]');
+    if (picksTab) picksTab.setAttribute('aria-label', '직관예정 ' + planN + '경기');
+
+    const box = $('statBox');
+    if (!box) return;
+    clear(box);
+    const homeN = GAMES.filter(g => g.ha === '홈').length;
+    const awayN = GAMES.length - homeN;
+    const capN = GAMES.filter(g => g.cap).length;
+    const wkN = GAMES.filter(isWeekend).length;
+    const tile = (k, v, small, cls) => el('div', {class:'stat' + (cls ? ' ' + cls : '')},
+      el('span', {class:'k', text:k}),
+      el('span', {class:'v'}, String(v), small ? el('small', {text:small}) : null));
+    box.append(
+      tile('확정 경기', GAMES.length, '경기'),
+      tile('홈·원정', homeN + '·' + awayN, ''),
+      tile('수도권', capN, '경기', 'accent'),
+      tile('주말', wkN, '경기', 'accent')
+    );
+  }
+
+  /* ================= 필터 ================= */
+  function renderFilters(){
+    const months = $('months');
+    if (months){
+      clear(months);
+      const mk = (id, label, cnt) => el('button', {
+        class:'chip', type:'button', 'aria-pressed': bMonth === id ? 'true' : 'false',
+        onclick: () => { bMonth = id; store.set(KEY_MONTH, id); renderFilters(); renderList(); }
+      }, label, el('span', {class:'n', text:String(cnt)}));
+      months.append(mk('all', '전체', GAMES.length));
+      for (let m = 3; m <= 8; m++) months.append(mk(String(m), m + '월', GAMES.filter(g => g.m === m).length));
+    }
+
+    const cap = $('capBtn');
+    if (cap){
+      cap.setAttribute('aria-pressed', bCap ? 'true' : 'false');
+      clear(cap);
+      cap.append(el('span', {class:'t', text:'수도권만'}), el('span', {class:'n', text:String(GAMES.filter(g => g.cap).length)}));
+    }
+    const wk = $('weekendBtn');
+    if (wk){
+      wk.setAttribute('aria-pressed', bWeekend ? 'true' : 'false');
+      clear(wk);
+      wk.append(el('span', {class:'t', text:'주말만 (토·일)'}), el('span', {class:'n', text:String(GAMES.filter(isWeekend).length)}));
+    }
+  }
+
+  function filteredList(){
+    let list = GAMES.slice();
+    if (bMonth !== 'all') list = list.filter(g => g.m === Number(bMonth));
+    if (bCap) list = list.filter(g => g.cap);
+    if (bWeekend) list = list.filter(isWeekend);
+    return list;
+  }
+
+  function renderCount(list){
+    const node = $('gameCount');
+    if (!node) return;
+    clear(node);
+    const parts = [];
+    if (bMonth !== 'all') parts.push(bMonth + '월');
+    if (bCap) parts.push('수도권');
+    if (bWeekend) parts.push('주말');
+    node.append(parts.length ? (parts.join(' · ') + ' · ') : '전체 ', el('b', {text:String(list.length)}), '경기');
+  }
+
+  /* ================= 경기 카드 ================= */
+  function gameCard(g, picks, opts){
+    const picked = picks.has(g.id);
+    const pickView = !!(opts && opts.pickView);
+    const card = el('article', {class:'game' + (picked ? ' is-picked' : ''), 'data-id': g.id});
+    const dowCls = g.dow === '토' ? ' sat' : g.dow === '일' ? ' sun' : '';
+    const meta = [el('span', {class:'venue', text: g.venue})];
+    if (g.time) meta.push(el('span', {class:'tag time', text: g.time + ' 개시'}));
+    if (opts && opts.showDday) meta.push(el('span', {class:'tag dday', text: ddayText(g)}));
+    if (g.cap) meta.push(el('span', {class:'tag cap', text:'수도권'}));
+    g.tags.forEach(tg => meta.push(el('span', {class:'tag hot', text:tg})));
+
+    const book = bookOf(g);
+    const bookKids = [el('span', {class:'k', text:'예매처'}), el('span', {class:'v', text: book ? book.name : '구단 안내'}), el('i', {'aria-hidden':'true', text:'↗'})];
+    const bookNode = book
+      ? el('a', {class: pickView ? 'book-link' : 'g-book', href: book.url, target:'_blank', rel:'noopener', 'aria-label': g.m + '월 ' + g.d + '일 ' + g.opp + '전 예매처 ' + book.name}, bookKids)
+      : el('div', {class: pickView ? 'book-link' : 'g-book'}, bookKids);
+
+    card.append(
+      el('div', {class:'g-top'},
+        el('div', {class:'g-date' + dowCls}, el('b', {text:String(g.d)}), el('span', {text:g.dow})),
+        el('div', {class:'g-main'},
+          el('div', {class:'g-title'}, el('span', {class:'vs', text: g.ha === '홈' ? 'vs' : '@'}), g.opp,
+            el('span', {class:'ha ' + (g.ha === '홈' ? 'home' : 'away'), text: g.ha})),
+          el('div', {class:'g-meta'}, meta),
+          bookNode
+        )
+      )
+    );
+
+    if (pickView){
+      card.append(el('button', {class:'g-pick unpick', type:'button',
+        'aria-label': g.m + '월 ' + g.d + '일 ' + g.opp + '전 직관예정 해제',
+        onclick: () => togglePick(g.id)}, '직관예정 해제'));
+    } else {
+      card.append(el('button', {class:'g-pick', type:'button', 'aria-pressed': picked ? 'true' : 'false',
+        'aria-label': g.m + '월 ' + g.d + '일 ' + g.opp + '전 직관 예정',
+        onclick: () => togglePick(g.id)}, picked ? '⭐ 직관예정' : '☆ 직관예정'));
+    }
+    return card;
+  }
+
+  function renderList(){
+    const box = $('gameList');
+    if (!box) return;
+    clear(box);
+    const picks = readPicks();
+    const list = filteredList();
+    renderCount(list);
+    const empty = $('emptyBox');
+    if (!list.length){
+      if (empty){
+        empty.hidden = false;
+        empty.textContent = (bCap && bWeekend) ? '이 달에는 수도권 주말 경기가 없어요.'
+          : bCap ? '이 달에는 수도권 경기가 없어요.'
+          : bWeekend ? '이 달에는 주말 경기가 없어요.'
+          : '해당 월에 경기가 없어요.';
+      }
+      return;
+    }
+    if (empty) empty.hidden = true;
+    const months = bMonth === 'all' ? [3,4,5,6,7,8] : [Number(bMonth)];
+    months.forEach(m => {
+      const arr = list.filter(g => g.m === m);
+      if (!arr.length) return;
+      const sec = el('section', {class:'group'});
+      sec.append(el('div', {class:'gh'},
+        el('h2', {text: m + '월'}),
+        el('span', {class:'n', text: arr.length + '경기'})
+      ));
+      let breakDone = false;
+      const crossesBreak = arr.some(x => x.date < '2027-07-02') && arr.some(x => x.date > '2027-07-07');
+      arr.forEach(g => {
+        if (m === 7 && !breakDone && crossesBreak && g.date > '2027-07-07'){
+          sec.append(el('div', {class:'break'},
+            el('span', {text:'☕'}),
+            el('span', {}, el('b', {text:'올스타 휴식기'}), '7/2(금)~7/7(수) · 올스타전 7/3(토)')
+          ));
+          breakDone = true;
+        }
+        sec.append(gameCard(g, picks));
+      });
+      box.append(sec);
+    });
+  }
+
+  /* ================= 직관예정 탭 ================= */
+  function plannedGames(picks){
+    return GAMES.filter(g => picks.has(g.id))
+      .sort((a, b) => a.date < b.date ? -1 : a.date > b.date ? 1 : 0);
+  }
+  function renderPicks(){
+    const box = $('picksList');
+    if (!box) return;
+    clear(box);
+    const picks = readPicks();
+    const list = plannedGames(picks);
+    const cnt = $('picksCount');
+    if (cnt) cnt.textContent = list.length + '경기';
+    const empty = $('picksEmpty');
+    if (!list.length){
+      if (empty) empty.hidden = false;
+      return;
+    }
+    if (empty) empty.hidden = true;
+    const months = [];
+    list.forEach(g => { if (months.indexOf(g.m) < 0) months.push(g.m); });
+    months.forEach(m => {
+      const arr = list.filter(g => g.m === m);
+      const sec = el('section', {class:'group'});
+      sec.append(el('div', {class:'gh'},
+        el('h2', {text: m + '월'}),
+        el('span', {class:'n', text: arr.length + '경기'})
+      ));
+      arr.forEach(g => sec.append(gameCard(g, picks, {pickView:true, showDday:true})));
+      box.append(sec);
+    });
+  }
+
+  function renderAll(){
+    renderSummary();
+    renderFilters();
+    renderList();
+    renderPicks();
+  }
+
+  /* ================= 탭 ================= */
+  let view = 'schedule';
+  function applyView(){
+    document.body.setAttribute('data-view', view);
+    document.querySelectorAll('#seg button').forEach(b => {
+      b.setAttribute('aria-selected', b.getAttribute('data-view') === view ? 'true' : 'false');
+    });
+  }
+  function setView(next){
+    view = next;
+    applyView();
+    if (view === 'picks') renderPicks();
+    else renderList();
+    window.scrollTo(0, 0);
+  }
+  document.querySelectorAll('#seg button').forEach(b => {
+    b.addEventListener('click', () => setView(b.getAttribute('data-view')));
+  });
+  const picksGoBtn = $('picksGoSchedule');
+  if (picksGoBtn) picksGoBtn.addEventListener('click', () => setView('schedule'));
+
+  /* ================= 필터 이벤트 ================= */
+  const capBtn = $('capBtn');
+  if (capBtn) capBtn.addEventListener('click', () => {
+    bCap = !bCap;
+    store.set(KEY_CAP, bCap ? '1' : '0');
+    renderFilters(); renderList();
+  });
+  const wkBtn = $('weekendBtn');
+  if (wkBtn) wkBtn.addEventListener('click', () => {
+    bWeekend = !bWeekend;
+    store.set(KEY_WEEKEND, bWeekend ? '1' : '0');
+    renderFilters(); renderList();
+  });
+
+  /* ================= boot ================= */
+  applyView();
+  renderAll();
+})();
+</script>
+</body>
+</html>
